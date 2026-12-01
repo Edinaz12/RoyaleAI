@@ -1,0 +1,27 @@
+name: Import pinned py-clash-bot source
+on:
+  push:
+    paths: ['.github/workflows/import-upstream.yml']
+jobs:
+  import:
+    if: github.repository == 'Edinaz12/RoyaleAI' && github.ref == 'refs/heads/main' && github.event.before == 'b05a1ae9696af4821489892ebd4e3820a2589b5b'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import reviewed revision into the empty project
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e pyproject.toml
+          revision=912d1234ba89c9fc11ed95202c8ea4b37012739d
+          git fetch --depth=1 https://github.com/pyclashbot/py-clash-bot.git "$revision"
+          test "$(git rev-parse FETCH_HEAD)" = "$revision"
+          git archive "$revision" | tar -x --exclude='.github/workflows/*'
+          mkdir -p docs/upstream-workflows
+          git archive "$revision" .github/workflows | tar -x -C docs/upstream-workflows --strip-components=2
+          git add --all
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: import py-clash-bot at 912d1234'
+          git push origin HEAD:main
