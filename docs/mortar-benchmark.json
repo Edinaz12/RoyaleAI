@@ -1,0 +1,167 @@
+{
+  "deck": "Mortar / Skeleton King / Archers",
+  "trained_battles": 256,
+  "replay_fit": {
+    "training_battles": 825,
+    "training_placements": 7310,
+    "heldout_battles": 195,
+    "heldout_placements": 1760
+  },
+  "training": {
+    "seed": 32400,
+    "archers": "mixed",
+    "blocks_of_32": [
+      "simple/mirror",
+      "self/mirror",
+      "strategic/mirror",
+      "random/mirror",
+      "self/mirror",
+      "strategic/mirror",
+      "strategic/giant",
+      "strategic/hog"
+    ]
+  },
+  "validation": {
+    "seed": 66100,
+    "battles_per_matchup": 12,
+    "opponent": "strategic",
+    "matchups": [
+      "mirror",
+      "giant"
+    ],
+    "candidates": [
+      {
+        "checkpoint": 64,
+        "score": 15,
+        "battles": {
+          "mirror": {
+            "wins": 7,
+            "draws": 0,
+            "losses": 5,
+            "truncated": 0,
+            "decisions": 2402,
+            "evo_archer_plays": 2,
+            "ability_presses": 0,
+            "evo_deck_battles": 6
+          },
+          "giant": {
+            "wins": 8,
+            "draws": 0,
+            "losses": 4,
+            "truncated": 0,
+            "decisions": 2795,
+            "evo_archer_plays": 5,
+            "ability_presses": 0,
+            "evo_deck_battles": 6
+          }
+        }
+      },
+      {
+        "checkpoint": 128,
+        "score": 15,
+        "battles": {
+          "mirror": {
+            "wins": 6,
+            "draws": 0,
+            "losses": 6,
+            "truncated": 0,
+            "decisions": 3145,
+            "evo_archer_plays": 8,
+            "ability_presses": 0,
+            "evo_deck_battles": 6
+          },
+          "giant": {
+            "wins": 9,
+            "draws": 0,
+            "losses": 3,
+            "truncated": 0,
+            "decisions": 3057,
+            "evo_archer_plays": 9,
+            "ability_presses": 0,
+            "evo_deck_battles": 6
+          }
+        }
+      },
+      {
+        "checkpoint": 192,
+        "score": 22,
+        "battles": {
+          "mirror": {
+            "wins": 10,
+            "draws": 0,
+            "losses": 2,
+            "truncated": 0,
+            "decisions": 3208,
+            "evo_archer_plays": 11,
+            "ability_presses": 0,
+            "evo_deck_battles": 6
+          },
+          "giant": {
+            "wins": 12,
+            "draws": 0,
+            "losses": 0,
+            "truncated": 0,
+            "decisions": 2914,
+            "evo_archer_plays": 12,
+            "ability_presses": 0,
+            "evo_deck_battles": 6
+          }
+        }
+      },
+      {
+        "checkpoint": 256,
+        "score": 19,
+        "battles": {
+          "mirror": {
+            "wins": 8,
+            "draws": 0,
+            "losses": 4,
+            "truncated": 0,
+            "decisions": 1873,
+            "evo_archer_plays": 8,
+            "ability_presses": 3,
+            "evo_deck_battles": 6
+          },
+          "giant": {
+            "wins": 11,
+            "draws": 0,
+            "losses": 1,
+            "truncated": 0,
+            "decisions": 1836,
+            "evo_archer_plays": 8,
+            "ability_presses": 3,
+            "evo_deck_battles": 6
+          }
+        }
+      }
+    ]
+  },
+  "selected_checkpoint": 192,
+  "test": {
+    "seed": 87100,
+    "battles": 64,
+    "opponent": "strategic",
+    "matchup": "mirror",
+    "archers": "mixed",
+    "before_ppo": {
+      "wins": 17,
+      "draws": 0,
+      "losses": 47,
+      "truncated": 0,
+      "decisions": 14369,
+      "evo_archer_plays": 61,
+      "ability_presses": 0,
+      "evo_deck_battles": 32
+    },
+    "selected": {
+      "wins": 50,
+      "draws": 0,
+      "losses": 14,
+      "truncated": 0,
+      "decisions": 15209,
+      "evo_archer_plays": 46,
+      "ability_presses": 0,
+      "evo_deck_battles": 32
+    }
+  }
+}

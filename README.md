@@ -38,6 +38,12 @@ Profil aus der festgeschriebenen Datenversion neu berechnen, optional mit wieder
 
 Für einen Vergleich ab identischer Netzinitialisierung erzeugt `init --no-experts --output vergleich/latest.pt` ein Modell ohne Replay-Vorwissen. Ein `latest.pt` speichert auch den Optimierer. Ein exportierter NPZ-Snapshot übernimmt Gewichte und Zähler und beginnt beim Weitertrainieren mit einem frischen Optimierer.
 
+## Gemessene Spielstärke
+
+Über 256 Trainingskämpfe wurden vier Modellstände verglichen. Der Stand nach **192 Kämpfen** gewann 22 von 24 Auswahlkämpfen gegen das eigene Deck und ein Riesen-Deck. Die mitgelieferte Datei enthält genau diese Gewichte.
+
+Im anschließenden Test gewann dieses Modell **50 von 64 Kämpfen (78,1 %)** gegen den strategischen Regelgegner mit demselben Deck. Das Ausgangsmodell mit identischem Replay-Vorwissen und ohne PPO-Training gewann **17 von 64 (26,6 %)** auf denselben Startbedingungen. Je 32 Kämpfe verwendeten die normale und die Evo-Variante. Das ausgewählte Modell wählte im Test 46 Evo-Bogenschützen-Einsätze und löste die Skelettkönig-Fähigkeit kein einziges Mal aus. Das ist ein konkreter Ansatzpunkt für weiteres Training. [Vollständige Messwerte und Seeds](docs/mortar-benchmark.json)
+
 ## Optional im Emulator spielen
 
 Im Spiel das oben genannte Deck auswählen. Aus dem Quellcode mit `.\.venv\Scripts\python -m pyclashbot` starten und in der Oberfläche Classic 1v1 sowie **RoyaleAI policy (1v1)** aktivieren. Der Trainingsschalter entscheidet, ob gewertete Kampfergebnisse weitere Updates auslösen. Unter Windows liegt der Live-Checkpoint in `%APPDATA%\py-clash-bot\royaleai\latest.pt`. Ohne dortigen Checkpoint verwendet der Bot das mitgelieferte Modell. Das Einrichten des Emulators ist unten im ursprünglichen Projekt beschrieben.
