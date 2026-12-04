@@ -1,19 +1,25 @@
+```markdown
 # Training
 
-Ein neues Verzeichnis startet mit dem mitgelieferten Mörser-Modell. Nach einem gewerteten Kampf speichert der Trainer Gewichte und Optimierer in `latest.pt`. Ein erneuter Aufruf im selben Verzeichnis setzt den Lauf fort.
+A new directory starts with the included Mortar model. After a scored battle, the trainer saves weights and optimizer state to `latest.pt`. Running the command again in the same directory resumes the run.
 
 ```powershell
-.\.venv\Scripts\python -m pyclashbot.learning simulate --directory mein-lauf --battles 100 --opponent self --archers mixed
-.\.venv\Scripts\python -m pyclashbot.learning simulate --directory mein-lauf --battles 32 --opponent strategic --matchup hog --evaluate --seed 81000
+.\.venv\Scripts\python -m pyclashbot.learning simulate --directory my-run --battles 100 --opponent self --archers mixed
+.\.venv\Scripts\python -m pyclashbot.learning simulate --directory my-run --battles 32 --opponent strategic --matchup hog --evaluate --seed 81000
+
 ```
 
-| Option | Auswahl |
+| Option | Choices |
 | --- | --- |
-| `--opponent` | `random`, `simple`, `strategic` oder `self` |
-| `--matchup` | `mirror`, `hog`, `giant`. Self-Play verwendet `mirror`. |
-| `--archers` | `normal`, `evo` oder `mixed` |
-| `--evaluate` | Spielt mit eingefrorenen Gewichten. |
+| `--opponent` | `random`, `simple`, `strategic`, or `self` |
+| `--matchup` | `mirror`, `hog`, `giant`. Self-play uses `mirror`. |
+| `--archers` | `normal`, `evo`, or `mixed` |
+| `--evaluate` | Plays with frozen weights. |
 
-**Replay-Vorwissen.** 7.310 Kartenplatzierungen aus 825 Leaderboard-Kämpfen liefern Startwerte für die Platzwahl. 195 andere Kämpfe blieben für die Prüfung zurück. Danach trainiert PPO im Simulator. [Datenquelle](https://huggingface.co/datasets/Cochon123/clash-royale-replays/tree/10cca44e9d863d06cf078f142d3e744f78698b0a/cleaned-legacy) · [Spielerfilter und Statistik](../pyclashbot/learning/leaderboard.json)
+**Replay Prior.** 7,310 card placements from 825 leaderboard battles provide initial values for tile selection. Another 195 battles were held out for validation. Afterwards, PPO trains in the simulator. [Data Source](https://huggingface.co/datasets/Cochon123/clash-royale-replays/tree/10cca44e9d863d06cf078f142d3e744f78698b0a/cleaned-legacy) · [suspicious link removed]
 
-**Frühere Messung.** In einem separaten Test gegen das eigene Deck gewann das Standardmodell 50 von 64 Kämpfen. Die echte Ladder wurde nicht gemessen. [Messwerte und Seeds](mortar-benchmark.json)
+**Earlier Benchmark.** In a separate test against its own deck, the default model won 50 out of 64 battles. The real ladder was not measured. [Metrics and Seeds](https://www.google.com/search?q=mortar-benchmark.json)
+
+```
+
+```
