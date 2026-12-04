@@ -1,28 +1,33 @@
 # RoyaleAI
 
-Ein Clash-Royale-Simulator für das Mörser-Deck mit Skelettkönig. Das mitgelieferte Modell spielt auf der CPU. Für das Training brauchst du weder das Spiel noch einen Emulator.
+A Clash Royale simulator for the Mortar deck with Skeleton King. The included model runs on the CPU. You need neither the game nor an emulator for training.
 
-**Deck:** Mörser · Skelettkönig · Bogenschützen (normal oder Evo) · Ritter · Holzstamm · Fledermäuse · Rakete · Koboldgang
+**Deck:** Mortar · Skeleton King · Archers (normal or Evo) · Knight · The Log · Bats · Rocket · Goblin Gang
 
-## Schnellstart für Windows
+## Quickstart for Windows
 
-Im Projektordner mit Python 3.12:
+In the project folder with Python 3.12:
 
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\python -m pip install -e ".[simulator]"
 .\.venv\Scripts\python -m pyclashbot.learning simulate --evaluate --battles 10 --opponent strategic
+
 ```
 
-## Modellvergleich
+## Model Comparison
 
-Siege in je 16 Simulator-Kämpfen pro Gegnerdeck, mit denselben Startbedingungen.
+Wins across 16 simulator battles per opponent deck, using the same starting conditions.
 
-| Modell | Mörser | Schweinereiter | Riese | Gesamt |
-| --- | ---: | ---: | ---: | ---: |
-| Standard | 11 | 16 | 15 | **42 / 48** |
-| Nach 64 weiteren Trainingskämpfen | 9 | 14 | 16 | **39 / 48** |
+| Model | Mortar | Hog Rider | Giant | Total |
+| --- | --- | --- | --- | --- |
+| Default | 11 | 16 | 15 | **42 / 48** |
+| After 64 additional training battles | 9 | 14 | 16 | **39 / 48** |
 
-[Training](docs/training.md) · [Versuchsmodell](experiments/mortar-plus64/) · [Emulator](docs/emulator.md) · [Entwicklung](CONTRIBUTING.md)
+[Training](https://www.google.com/search?q=docs/training.md) · [Experimental Model](https://www.google.com/search?q=experiments/mortar-plus64/) · [Emulator](https://www.google.com/search?q=docs/emulator.md) · [Contributing](CONTRIBUTING.md)
 
-RoyaleAI erweitert py-clash-bot um Replay-Training, Simulator und Modellsteuerung. [Herkunft](docs/upstream.md) · [Lizenz](LICENSE)
+RoyaleAI extends py-clash-bot with replay training, a simulator, and model control. [Upstream](https://www.google.com/search?q=docs/upstream.md) · [License](https://www.google.com/search?q=LICENSE)
+
+```
+
+```
