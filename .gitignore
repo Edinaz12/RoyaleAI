@@ -1,0 +1,24 @@
+.DS_Store
+platform-tools/
+*.egg-info/
+cert
+node_modules
+.venv
+build
+dist
+*.spec
+__version__
+__pycache__
+recordings
+scripts/capture_output/
+.pytest_cache/
+docs/reference/
+.claude/
+.claude/settings.local.json
+.DS_Store
+*.egg-info
+# RoyaleAI runtime artifacts belong in the local app-data directory, never Git.
+royaleai-data/
+*.pt
+*.npz
+!pyclashbot/learning/mortar.npz
