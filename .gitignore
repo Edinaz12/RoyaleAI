@@ -13,12 +13,9 @@ recordings
 scripts/capture_output/
 .pytest_cache/
 docs/reference/
-.claude/
-.claude/settings.local.json
-.DS_Store
-*.egg-info
 # RoyaleAI runtime artifacts belong in the local app-data directory, never Git.
 royaleai-data/
 *.pt
 *.npz
 !pyclashbot/learning/mortar.npz
+!experiments/*/model.npz

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pyclashbot"
 version = "v0.0.0"
-description = "Automated Clash Royale"
+description = "Clash Royale battle simulation and policy training"
 authors = [
     { name = "Matthew Miglio", email = "matthew@pyclashbot.app" },
     { name = "Martin Miglio", email = "code@martinmiglio.dev" },
@@ -43,7 +43,7 @@ exclude = ["assets*", "scripts*"]
 "pyclashbot.learning" = ["*.json", "mortar.npz"]
 
 [project.urls]
-homepage = "https://pyclashbot.app"
+homepage = "https://github.com/Edinaz12/RoyaleAI"
 
 [dependency-groups]
 build = [

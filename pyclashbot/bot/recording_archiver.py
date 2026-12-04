@@ -10,7 +10,7 @@ deletes the source packs.
 
 Idempotency / crash-safety
 --------------------------
-The worker is stopped by an OS-level ``terminate()`` (see the root AGENTS.md), so
+The worker is stopped by an OS-level ``terminate()``, so
 this routine can die at any instruction. Two failure modes matter, both about
 disk, not data: losing the odd fight is fine, but **duplicated packs** and
 **unbounded disk growth** are not. The protocol below is self-healing against an

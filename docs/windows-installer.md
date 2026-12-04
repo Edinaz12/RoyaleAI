@@ -1,6 +1,6 @@
-# Windows installer
+# Windows installer (upstream)
 
-py-clash-bot ships as a per-user `.msi`. This page covers where it installs,
+For RoyaleAI, follow the [source installation](../README.md). The upstream py-clash-bot release ships as a per-user `.msi`. This page covers where it installs,
 where your data lives, and what to do if Windows gets in the way. Download it
 from the [latest release](https://github.com/pyclashbot/py-clash-bot/releases/latest).
 
