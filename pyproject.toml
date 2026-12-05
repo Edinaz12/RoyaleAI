@@ -28,7 +28,7 @@ dependencies = [
 
 [project.optional-dependencies]
 learning = ["torch>=2.8,<3"]
-simulator = ["torch>=2.8,<3", "royalegym[sim]==0.1.31", "royalesim==0.1.54"]
+simulator = ["torch>=2.8,<3", "royalegym[sim]==0.1.31", "royalesim==0.1.62"]
 # Temporary: emuctl is not on PyPI yet, so pin the pushed sync-facade commit.
 # Replace with a version range (`emuctl>=x,<y`) once it is published.
 headless = [
